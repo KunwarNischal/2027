@@ -1,0 +1,13 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+html,body,#root{height:100%;margin:0;overflow:hidden}
+body{background:radial-gradient(ellipse at 50% 35%,#101c4a,#050a1f 55%,#010208);color:#f8f5ec;font-family:'Cormorant Garamond',Georgia,serif}
+.cinzel{font-family:Cinzel,Georgia,serif}
+.gold{background:linear-gradient(100deg,#a9813a,#f7e7b4 30%,#c9a24d 50%,#fff6d5 70%,#a9813a);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:-250% 0}}
+.glass{background:rgba(255,255,255,.07);border:1px solid rgba(247,231,180,.35);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 20px 60px rgba(0,0,0,.45)}
+.btn{font-family:Cinzel,serif;font-weight:800;letter-spacing:.1em;border-radius:999px;padding:.95rem 1.6rem;min-height:48px;transition:transform .25s,box-shadow .25s}
+.btn:hover{transform:translateY(-2px)} .btn:focus-visible{outline:2px solid #fff;outline-offset:3px}
+.primary{background:linear-gradient(120deg,#c9a24d,#fbeeba,#c9a24d);color:#121433;box-shadow:0 0 28px rgba(232,196,110,.55)}
+.primary:hover{box-shadow:0 0 48px rgba(247,222,150,.85)}
+.safe{padding:max(1rem,env(safe-area-inset-top)) 1.25rem max(1.25rem,env(safe-area-inset-bottom))}
+@media (prefers-reduced-motion:reduce){.gold{animation:none}}
